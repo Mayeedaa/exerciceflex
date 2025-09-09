@@ -1,0 +1,19 @@
+.image-gallery{
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    align-items: center;
+
+
+}
+@media (max-width:500px) {
+    .image-gallery{
+    flex-direction: column;
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    align-items: center;
+
+}
+}
